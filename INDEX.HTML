@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio Qhiandra Zahiyah Rhamadani</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    color:#333;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    padding:30px 0;
+}
+
+.header{
+    background:white;
+    border-radius:20px;
+    padding:40px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+    margin-bottom:25px;
+}
+
+.profile-img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #764ba2;
+    margin-bottom:15px;
+}
+
+.header h1{
+    color:#4c1d95;
+    margin-bottom:10px;
+}
+
+.header p{
+    color:#666;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h2{
+    color:#5b21b6;
+    margin-bottom:15px;
+    border-bottom:2px solid #eee;
+    padding-bottom:10px;
+}
+
+.card p{
+    line-height:1.8;
+}
+
+.card ul{
+    padding-left:20px;
+}
+
+.card li{
+    margin-bottom:8px;
+}
+
+.skill{
+    margin-bottom:15px;
+}
+
+.skill-name{
+    margin-bottom:5px;
+    font-weight:600;
+}
+
+.bar{
+    width:100%;
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.progress{
+    height:12px;
+    background:#6d28d9;
+}
+
+.footer{
+    text-align:center;
+    color:white;
+    margin-top:30px;
+    padding:20px;
+}
+
+.quote{
+    text-align:center;
+    font-style:italic;
+    color:#555;
+    margin-top:15px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <!-- Ganti foto.jpg dengan foto kamu -->
+        <img src="foto.jpg" alt="Foto Profil" class="profile-img">
+
+        <h1>Qhiandra Zahiyah Rhamadani</h1>
+        <p>Pelajar SMA | Peminat Sosiologi dan Hubungan Internasional</p>
+
+        <div class="quote">
+            "Mimpi yang besar dimulai dari langkah kecil, kerja keras, dan keberanian untuk terus belajar."
+        </div>
+    </div>
+
+    <div class="grid">
+
+        <div class="card">
+            <h2>👤 Tentang Saya</h2>
+            <p>
+                Halo! Saya Qhiandra Zahiyah Rhamadani, siswi kelas X
+                SMA Prestasi Prima yang memiliki minat besar dalam
+                bidang ilmu sosial, khususnya sosiologi dan hubungan
+                internasional. Saya senang membaca buku, mendengarkan
+                musik, serta mengedit foto dan video untuk menyalurkan
+                kreativitas saya.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>📍 Data Pribadi</h2>
+            <p><b>Nama:</b> Qhiandra Zahiyah Rhamadani</p>
+            <p><b>Alamat:</b> Jalan Gudang Air No.20, Kelurahan Rambutan, Kecamatan Ciracas</p>
+            <p><b>Pendidikan:</b> SMA Kelas X</p>
+            <p><b>Sekolah:</b> SMA Prestasi Prima</p>
+        </div>
+
+        <div class="card">
+            <h2>🎯 Cita-cita</h2>
+            <p>
+                Menjadi seorang Ahli Sosiologi dan Diplomat yang dapat
+                memahami berbagai fenomena sosial serta membangun
+                hubungan internasional yang baik.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🎓 Target Pendidikan</h2>
+            <ul>
+                <li>Universitas Gadjah Mada (UGM)</li>
+                <li>Jurusan Sosiologi</li>
+                <li>Jurusan Hubungan Internasional (HI)</li>
+                <li>Beasiswa University of Toronto</li>
+                <li>Beasiswa University of Oxford</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>💻 Keahlian</h2>
+
+            <div class="skill">
+                <div class="skill-name">Editing Foto & Video</div>
+                <div class="bar">
+                    <div class="progress" style="width:85%;"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">IPS</div>
+                <div class="bar">
+                    <div class="progress" style="width:90%;"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <div class="skill-name">Bahasa Inggris</div>
+                <div class="bar">
+                    <div class="progress" style="width:88%;"></div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="card">
+            <h2>📚 Mata Pelajaran Favorit</h2>
+            <ul>
+                <li>Sosiologi</li>
+                <li>Bahasa Inggris</li>
+                <li>Ekonomi</li>
+                <li>Geografi</li>
+                <li>Sejarah</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🥋 Pengalaman Organisasi</h2>
+            <p>
+                <b>Bendahara Ekstrakurikuler Taekwondo</b>
+            </p>
+            <br>
+            <p>
+                Bertanggung jawab dalam membantu pengelolaan keuangan,
+                pencatatan dana kegiatan, dan mendukung kelancaran
+                program ekstrakurikuler Taekwondo.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>🌟 Hobi & Minat</h2>
+            <ul>
+                <li>📖 Membaca Buku</li>
+                <li>🎵 Mendengarkan Musik</li>
+                <li>🎬 Mengedit Foto dan Video</li>
+                <li>🌏 Mempelajari Isu Sosial dan Internasional</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🔥 Motivasi</h2>
+            <p>
+                Saya percaya bahwa pendidikan adalah investasi terbaik
+                untuk masa depan. Dengan semangat belajar yang tinggi,
+                saya ingin terus mengembangkan kemampuan akademik,
+                bahasa Inggris, dan keterampilan kepemimpinan agar
+                dapat mencapai cita-cita sebagai ahli sosiologi dan
+                diplomat yang memberikan kontribusi positif bagi
+                Indonesia dan dunia internasional.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>📞 Kontak</h2>
+            <p><b>Instagram:</b> @444vvalerie</p>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        © 2026 Portofolio Qhiandra Zahiyah Rhamadani
+    </div>
+
+</div>
+
+</body>
+</html>
